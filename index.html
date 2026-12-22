@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WebCraft — создание сайтов</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+        /* Новый дизайн главной страницы */
+        .hero {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(120deg, #F0E7FF, #FFE8F4 55%, #DDF7FF);
+            padding: 85px 0;
+        }
+
+        .hero::before,
+        .hero::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero::before {
+            width: 240px;
+            height: 240px;
+            background: #F7B9E8;
+            opacity: .5;
+            top: -130px;
+            left: -100px;
+        }
+
+        .hero::after {
+            width: 300px;
+            height: 300px;
+            background: #B7DFFF;
+            opacity: .55;
+            bottom: -190px;
+            right: -80px;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            gap: 45px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5vw, 58px);
+            font-weight: 900;
+            color: #25154E;
+        }
+
+        .hero h1 span {
+            color: #8545F5;
+        }
+
+        .subtitle {
+            background: #E5D5FF;
+            color: #7136D5;
+            padding: 9px 17px;
+            border-radius: 30px;
+            letter-spacing: 1px;
+        }
+
+        .hero-description {
+            color: #55496D;
+            max-width: 500px;
+        }
+
+        .main-button {
+            background: linear-gradient(110deg, #7138F2, #E94EAB);
+            border-radius: 13px;
+            padding: 16px 30px;
+        }
+
+        .hero-image {
+            flex: 1;
+            width: 50%;
+            min-width: 300px;
+        }
+
+        .hero-illustration {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Преимущества */
+        .advantages {
+            padding: 80px 0;
+            background: #FFFFFF;
+        }
+
+        .advantages h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 45px;
+            color: #25154E;
+        }
+
+        .advantage-card {
+            border: none;
+            border-radius: 20px;
+            min-height: 235px;
+            padding: 27px;
+        }
+
+        .advantage-card:nth-child(1) {
+            background: #F0E8FF;
+        }
+
+        .advantage-card:nth-child(2) {
+            background: #FFEAF4;
+        }
+
+        .advantage-card:nth-child(3) {
+            background: #E5F7FF;
+        }
+
+        .advantage-icon {
+            width: 90px;
+            height: 90px;
+            display: block;
+            margin-bottom: 18px;
+        }
+
+        .advantage-card h3 {
+            font-size: 20px;
+            color: #302052;
+        }
+
+        .advantage-card p {
+            color: #615675;
+        }
+
+        .footer {
+            background: #241746;
+            color: white;
+            padding: 30px 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 55px 0;
+            }
+
+            .hero-image {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .hero-content {
+                gap: 35px;
+            }
+
+            .advantages h2 {
+                font-size: 29px;
+            }
+
+            .advantage-card {
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="/" class="logo">WebCraft<span>.</span></a>
+
+            <nav class="navigation">
+                <a href="/">Главная</a>
+                <a href="/primery.html">Примеры оформления</a>
+                <a href="/uslugi.html">Услуги</a>
+                <a href="/zayavka.html" class="nav-button">
+                    Оставить заявку
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <p class="subtitle">СОЗДАНИЕ ВЕБ-САЙТОВ</p>
+
+                    <h1>Ваш сайт начинается с идеи</h1>
+
+                    <p class="hero-description">
+                        Поможем представить ваш проект в интернете.
+                        Расскажите о своей идее, а мы подготовим
+                        подходящее решение.
+                    </p>
+
+                    <a href="/zayavka.html" class="main-button">
+                        Оставить заявку
+                    </a>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <!-- 2D-иллюстрация ноутбука -->
+                    <svg class="hero-illustration"
+                         viewBox="0 0 560 430"
+                         xmlns="http://www.w3.org/2000/svg"
+                         role="img"
+                         aria-label="Иллюстрация ноутбука с макетом сайта">
+
+                        <circle cx="280" cy="210" r="185" fill="#DCCBFF"/>
+                        <circle cx="420" cy="90" r="45" fill="#FFB8DF"/>
+                        <circle cx="100" cy="315" r="35" fill="#7EDCF4"/>
+
+                        <!-- Декоративные фигуры -->
+                        <path d="M75 100 L90 65 L105 100 L140 115 L105 130 L90 165 L75 130 L40 115 Z"
+                              fill="#A76AF5"/>
+
+                        <path d="M465 255 L477 230 L489 255 L514 267 L489 279 L477 304 L465 279 L440 267 Z"
+                              fill="#FFB32C"/>
+
+                        <!-- Экран ноутбука -->
+                        <rect x="105" y="65" width="350" height="250"
+                              rx="20" fill="#30205D"/>
+
+                        <rect x="118" y="78" width="324" height="224"
+                              rx="12" fill="#FFFFFF"/>
+
+                        <!-- Верхняя панель -->
+                        <path d="M130 78 H430 Q442 78 442 90 V112 H118 V90 Q118 78 130 78"
+                              fill="#F0E8FF"/>
+
+                        <circle cx="138" cy="95" r="6" fill="#FF68AC"/>
+                        <circle cx="158" cy="95" r="6" fill="#FFC94F"/>
+                        <circle cx="178" cy="95" r="6" fill="#55D6B0"/>
+
+                        <!-- Макет страницы -->
+                        <rect x="140" y="130" width="110" height="12"
+                              rx="6" fill="#7545F5"/>
+
+                        <rect x="140" y="155" width="145" height="9"
+                              rx="4" fill="#D8D0EA"/>
+
+                        <rect x="140" y="173" width="120" height="9"
+                              rx="4" fill="#D8D0EA"/>
+
+                        <rect x="140" y="200" width="75" height="25"
+                              rx="8" fill="#EC55A5"/>
+
+                        <!-- Иллюстрация внутри экрана -->
+                        <rect x="300" y="130" width="120" height="105"
+                              rx="13" fill="#DCCBFF"/>
+
+                        <circle cx="360" cy="157" r="18" fill="#FFD166"/>
+
+                        <path d="M310 215 L345 176 L370 202 L390 180 L415 215 Z"
+                              fill="#8951EA"/>
+
+                        <!-- Нижние карточки -->
+                        <rect x="140" y="250" width="80" height="35"
+                              rx="8" fill="#FCE0F0"/>
+
+                        <rect x="230" y="250" width="80" height="35"
+                              rx="8" fill="#D7F3FF"/>
+
+                        <rect x="320" y="250" width="100" height="35"
+                              rx="8" fill="#E5D9FF"/>
+
+                        <!-- Основание ноутбука -->
+                        <path d="M75 315 H485 L450 355 H110 Z"
+                              fill="#7545F5"/>
+
+                        <path d="M110 315 H450 L425 340 H135 Z"
+                              fill="#A27AF8"/>
+
+                        <path d="M230 340 H330 L320 350 H240 Z"
+                              fill="#4B2B9C"/>
+
+                        <!-- Плавающие символы -->
+                        <rect x="450" y="145" width="65" height="65"
+                              rx="15" fill="#EC55A5"/>
+
+                        <path d="M475 163 L475 193 L484 184 L492 198 L500 193 L492 179 L505 179 Z"
+                              fill="#FFFFFF"/>
+
+                        <rect x="40" y="235" width="58" height="58"
+                              rx="14" fill="#35B9E8"/>
+
+                        <path d="M55 252 L70 252 L70 277 L55 277 Z"
+                              fill="#FFFFFF"/>
+
+                        <path d="M63 248 L63 281"
+                              stroke="#35B9E8" stroke-width="3"/>
+
+                    </svg>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="advantages">
+            <div class="container">
+
+                <h2>Что вы получите?</h2>
+
+                <div class="advantages-list">
+
+                    <div class="advantage-card">
+
+                        <!-- 2D-ракета -->
+                        <svg class="advantage-icon" viewBox="0 0 100 100"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 70 L10 90 L35 82 L45 68 Z"
+                                  fill="#FFB32C"/>
+                            <path d="M35 65 L15 75 L25 55 L40 48 Z"
+                                  fill="#EC55A5"/>
+                            <path d="M35 60 C38 35 58 10 85 10
+                                     C85 38 65 65 42 70 Z"
+                                  fill="#8A52EF"/>
+                            <circle cx="64" cy="35" r="11"
+                                    fill="#D9F5FF"/>
+                            <circle cx="64" cy="35" r="6"
+                                    fill="#35B9E8"/>
+                            <path d="M39 64 L28 86 L48 72 Z"
+                                  fill="#EC55A5"/>
+                            <path d="M20 70 L10 90 L30 80 Z"
+                                  fill="#FFD166"/>
+                        </svg>
+
+                        <h3>Индивидуальный подход</h3>
+
+                        <p>
+                            Структура и оформление сайта
+                            под особенности вашего проекта.
+                        </p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <!-- 2D-компьютер с кодом -->
+                        <svg class="advantage-icon" viewBox="0 0 100 100"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="10" width="84" height="58"
+                                  rx="9" fill="#7545F5"/>
+                            <rect x="15" y="17" width="70" height="44"
+                                  rx="5" fill="#DDF5FF"/>
+                            <path d="M38 30 L27 39 L38 48"
+                                  stroke="#7545F5" stroke-width="5"
+                                  fill="none" stroke-linecap="round"/>
+                            <path d="M62 30 L73 39 L62 48"
+                                  stroke="#EC55A5" stroke-width="5"
+                                  fill="none" stroke-linecap="round"/>
+                            <path d="M56 27 L44 52"
+                                  stroke="#7545F5" stroke-width="5"
+                                  stroke-linecap="round"/>
+                            <path d="M35 70 H65 L73 85 H27 Z"
+                                  fill="#35B9E8"/>
+                            <rect x="43" y="70" width="14" height="6"
+                                  rx="2" fill="#7545F5"/>
+                        </svg>
+
+                        <h3>Удобная навигация</h3>
+
+                        <p>
+                            Понятное расположение разделов
+                            и простое взаимодействие с сайтом.
+                        </p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <!-- 2D-монитор и телефон -->
+                        <svg class="advantage-icon" viewBox="0 0 100 100"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <rect x="5" y="15" width="68" height="52"
+                                  rx="7" fill="#35B9E8"/>
+                            <rect x="11" y="21" width="56" height="39"
+                                  rx="4" fill="#FFFFFF"/>
+                            <rect x="17" y="28" width="25" height="5"
+                                  rx="2" fill="#7545F5"/>
+                            <rect x="17" y="38" width="43" height="4"
+                                  rx="2" fill="#DCCBFF"/>
+                            <rect x="17" y="47" width="35" height="4"
+                                  rx="2" fill="#DCCBFF"/>
+                            <path d="M25 68 H55 L61 78 H19 Z"
+                                  fill="#7545F5"/>
+                            <rect x="69" y="39" width="25" height="48"
+                                  rx="6" fill="#EC55A5"/>
+                            <rect x="73" y="45" width="17" height="31"
+                                  rx="3" fill="#FFFFFF"/>
+                            <circle cx="81.5" cy="81" r="2"
+                                    fill="#FFFFFF"/>
+                        </svg>
+
+                        <h3>Адаптивное оформление</h3>
+
+                        <p>
+                            Удобное отображение страниц
+                            на компьютерах и мобильных устройствах.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>
+                WebCraft — сайт для приёма заявок на веб-разработку
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Вход в WebCraft</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+            background:
+                radial-gradient(circle at 10% 15%, #f9dff0 0, transparent 27%),
+                radial-gradient(circle at 90% 85%, #dff5ff 0, transparent 27%),
+                #f7f3ff;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 950px;
+            min-height: 550px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 18px 55px rgba(81, 38, 201, 0.13);
+        }
+
+        /* ЛЕВАЯ ЧАСТЬ */
+
+        .login-art {
+            background: linear-gradient(145deg, #7545f5, #a64de0);
+            color: white;
+            padding: 45px 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-art h2 {
+            font-size: 30px;
+            line-height: 1.3;
+            margin: 30px 0 15px;
+        }
+
+        .login-art p {
+            color: #f0e9ff;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .login-art svg {
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        /* ПРАВАЯ ЧАСТЬ */
+
+        .login-content {
+            padding: 55px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .logo {
+            text-align: center;
+            font-size: 32px;
+            font-weight: 800;
+            color: #7545f5;
+            margin-bottom: 15px;
+        }
+
+        .logo span {
+            color: #ed55a5;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 25px;
+            margin-bottom: 12px;
+            color: #30234f;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #827a94;
+            margin-bottom: 35px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 9px;
+            font-weight: bold;
+            color: #30234f;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e8e1f5;
+            border-radius: 12px;
+            font-size: 14px;
+            background: #fcfaff;
+            color: #30234f;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #8958ef;
+            background: white;
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(100deg, #7545f5, #e34d9d);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            filter: brightness(1.05);
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        #loginMessage {
+            margin-top: 18px;
+            text-align: center;
+            font-size: 14px;
+            color: #dc3e75;
+            min-height: 18px;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 25px;
+            color: #7545f5;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 750px) {
+            .login-container {
+                grid-template-columns: 1fr;
+                max-width: 450px;
+            }
+
+            .login-art {
+                padding: 30px;
+            }
+
+            .login-art svg {
+                max-width: 210px;
+            }
+
+            .login-art h2 {
+                font-size: 24px;
+                text-align: center;
+            }
+
+            .login-art p {
+                text-align: center;
+            }
+
+            .login-content {
+                padding: 35px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-art">
+
+            <svg viewBox="0 0 320 250"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-label="Иллюстрация компьютера">
+
+                <rect x="40" y="35" width="240" height="155"
+                      rx="15" fill="#ffffff"/>
+
+                <rect x="40" y="35" width="240" height="28"
+                      rx="15" fill="#e9ddff"/>
+
+                <circle cx="57" cy="49" r="5" fill="#ed55a5"/>
+                <circle cx="74" cy="49" r="5" fill="#ffd166"/>
+                <circle cx="91" cy="49" r="5" fill="#61d6d1"/>
+
+                <rect x="65" y="82" width="85" height="10"
+                      rx="5" fill="#7545f5"/>
+
+                <rect x="65" y="102" width="150" height="7"
+                      rx="3" fill="#d8cafa"/>
+
+                <rect x="65" y="117" width="120" height="7"
+                      rx="3" fill="#d8cafa"/>
+
+                <rect x="65" y="140" width="75" height="27"
+                      rx="8" fill="#ed55a5"/>
+
+                <rect x="195" y="82" width="60" height="75"
+                      rx="10" fill="#dff5ff"/>
+
+                <circle cx="225" cy="107" r="15"
+                        fill="#35b9e8"/>
+
+                <path d="M207 145 Q225 117 243 145"
+                      fill="#7545f5"/>
+
+                <path d="M20 192 H300 L280 212 H40 Z"
+                      fill="#e9ddff"/>
+
+                <rect x="130" y="192" width="60" height="8"
+                      rx="4" fill="#c6b3f0"/>
+
+                <circle cx="275" cy="30" r="18" fill="#ffd166"/>
+
+                <path d="M275 19 L279 27 L288 30 L279 33
+                         L275 41 L271 33 L262 30 L271 27 Z"
+                      fill="#ffffff"/>
+
+                <circle cx="28" cy="125" r="12" fill="#ed55a5"/>
+
+                <path d="M28 118 V132 M21 125 H35"
+                      stroke="#ffffff" stroke-width="3"
+                      stroke-linecap="round"/>
+            </svg>
+
+            <h2>Добро пожаловать в WebCraft!</h2>
+
+            <p>
+                Здесь вы можете управлять поступившими заявками
+                и следить за обращениями клиентов.
+            </p>
+
+        </div>
+
+        <div class="login-content">
+
+            <div class="logo">WebCraft<span>.</span></div>
+
+            <h1>Панель администратора</h1>
+
+            <p class="subtitle">
+                Войдите в свой аккаунт
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="username">Логин</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Введите логин"
+                        required
+                        autocomplete="username"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Введите пароль"
+                        required
+                        autocomplete="current-password"
+                    >
+                </div>
+
+                <button type="submit" id="loginButton">
+                    Войти
+                </button>
+
+                <p id="loginMessage" role="status"></p>
+
+            </form>
+
+            <a href="/" class="back-link">
+                ← Вернуться на главную
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="/js/login.js"></script>
+
+</body>
+</html>

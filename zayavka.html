@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebCraft — заявка</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #21183d;
+            background: #f7f3ff;
+        }
+
+        /* ШАПКА */
+        header.header {
+            width: 100%;
+            background: #ffffff !important;
+            padding: 20px 35px !important;
+            border-bottom: 1px solid #eee6ff;
+            box-shadow: 0 4px 20px rgba(81, 38, 201, 0.08);
+        }
+
+        header.header .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        header.header .logo {
+            color: #7545f5 !important;
+            font-size: 27px;
+            font-weight: 800;
+            text-decoration: none !important;
+        }
+
+        header.header .navigation {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        header.header .navigation a {
+            color: #30234f !important;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none !important;
+        }
+
+        header.header .navigation a:last-child {
+            color: white !important;
+            background: linear-gradient(100deg, #7545f5, #e34d9d);
+            padding: 12px 20px;
+            border-radius: 12px;
+        }
+
+        /* ОСНОВНАЯ СТРАНИЦА */
+        .request-page {
+            min-height: 100vh;
+            padding: 55px 20px;
+            background:
+                radial-gradient(circle at 10% 15%, #f9dff0 0, transparent 25%),
+                radial-gradient(circle at 90% 80%, #dff5ff 0, transparent 27%),
+                #f7f3ff;
+        }
+
+        .request-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .request-heading {
+            text-align: center;
+            margin-bottom: 38px;
+        }
+
+        .request-heading span {
+            color: #e34d9d;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .request-heading h1 {
+            margin: 15px 0;
+            font-size: clamp(30px, 5vw, 46px);
+            color: #5126c9;
+        }
+
+        .request-heading p {
+            color: #716987;
+            line-height: 1.7;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* КАРТОЧКА */
+        .request-card {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 15px 50px rgba(81, 38, 201, 0.12);
+        }
+
+        /* ИЛЛЮСТРАЦИЯ */
+        .request-art {
+            padding: 45px 35px;
+            background: linear-gradient(145deg, #7545f5, #a64de0);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .request-art h2 {
+            font-size: 27px;
+            line-height: 1.3;
+            margin: 25px 0 12px;
+        }
+
+        .request-art p {
+            color: #f0e9ff;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .request-art svg {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        /* ФОРМА */
+        .request-form {
+            padding: 45px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #30234f;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e8e1f5;
+            border-radius: 12px;
+            background: #fcfaff;
+            color: #30234f;
+            font: inherit;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #8958ef;
+            background: white;
+        }
+
+        .form-group textarea {
+            min-height: 125px;
+            resize: vertical;
+        }
+
+        .request-submit {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 13px;
+            background: linear-gradient(100deg, #7545f5, #e34d9d);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .request-submit:hover {
+            filter: brightness(1.05);
+        }
+
+        .required-note {
+            margin-top: 15px;
+            color: #827a94;
+            font-size: 12px;
+        }
+
+        #formMessage {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        /* ПОДВАЛ */
+        .request-footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #827a94;
+            font-size: 13px;
+        }
+
+        /* МОБИЛЬНАЯ ВЕРСИЯ */
+        @media (max-width: 750px) {
+            header.header .container {
+                flex-direction: column;
+            }
+
+            header.header .navigation {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .request-card {
+                grid-template-columns: 1fr;
+            }
+
+            .request-art {
+                padding: 30px;
+            }
+
+            .request-art svg {
+                max-width: 210px;
+            }
+
+            .request-form {
+                padding: 28px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <a href="/" class="logo">WebCraft</a>
+
+        <nav class="navigation">
+            <a href="/">Главная</a>
+            <a href="/primery.html">Примеры оформления</a>
+            <a href="/uslugi.html">Услуги</a>
+            <a href="/zayavka.html">Оставить заявку</a>
+        </nav>
+    </div>
+</header>
+
+<main class="request-page">
+    <div class="request-container">
+
+        <div class="request-heading">
+            <span>СВЯЖИТЕСЬ С НАМИ</span>
+            <h1>Расскажите о своём проекте</h1>
+            <p>
+                Заполните форму, чтобы рассказать о своей идее
+                и указать, какой сайт вам необходим.
+            </p>
+        </div>
+
+        <div class="request-card">
+
+            <div class="request-art">
+
+                <svg viewBox="0 0 320 260"
+                     xmlns="http://www.w3.org/2000/svg"
+                     aria-label="Иллюстрация веб-сайта">
+
+                    <rect x="38" y="35" width="244" height="165"
+                          rx="15" fill="#ffffff"/>
+
+                    <rect x="38" y="35" width="244" height="30"
+                          rx="15" fill="#e9ddff"/>
+
+                    <circle cx="56" cy="50" r="5" fill="#f46ba9"/>
+                    <circle cx="73" cy="50" r="5" fill="#ffc857"/>
+                    <circle cx="90" cy="50" r="5" fill="#61d6d1"/>
+
+                    <rect x="58" y="82" width="100" height="12"
+                          rx="6" fill="#7545f5"/>
+
+                    <rect x="58" y="103" width="135" height="7"
+                          rx="3" fill="#d8cafa"/>
+
+                    <rect x="58" y="117" width="110" height="7"
+                          rx="3" fill="#d8cafa"/>
+
+                    <rect x="58" y="143" width="70" height="28"
+                          rx="8" fill="#ed55a5"/>
+
+                    <rect x="205" y="85" width="55" height="75"
+                          rx="9" fill="#dff5ff"/>
+
+                    <circle cx="232" cy="108" r="15" fill="#35b9e8"/>
+
+                    <path d="M215 145 Q232 118 249 145"
+                          fill="#7545f5"/>
+
+                    <path d="M20 205 H300 L280 224 H40 Z"
+                          fill="#e9ddff"/>
+
+                    <rect x="132" y="205" width="56" height="7"
+                          rx="3" fill="#c6b3f0"/>
+
+                    <circle cx="270" cy="28" r="18" fill="#ffd166"/>
+
+                    <path d="M270 17 L274 26 L284 28 L274 32
+                             L270 41 L266 32 L256 28 L266 26 Z"
+                          fill="#ffffff"/>
+
+                    <circle cx="35" cy="115" r="12" fill="#ed55a5"/>
+
+                    <path d="M35 108 V122 M28 115 H42"
+                          stroke="#ffffff" stroke-width="3"
+                          stroke-linecap="round"/>
+
+                    <path d="M245 190 L255 180 L265 190 L255 200 Z"
+                          fill="#35b9e8"/>
+                </svg>
+
+                <h2>Ваша идея — наш следующий проект!</h2>
+
+                <p>
+                    Расскажите нам о своей задумке.
+                    Мы поможем подобрать подходящее решение
+                    для вашего будущего сайта.
+                </p>
+            </div>
+
+            <form class="request-form" id="requestForm">
+
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input type="text" id="name"
+                           name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Электронная почта *</label>
+                    <input type="email" id="email"
+                           name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Номер телефона *</label>
+                    <input type="tel" id="phone"
+                           name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="siteType">Какой сайт вам нужен? *</label>
+
+                    <select id="siteType" name="siteType" required>
+                        <option value="">Выберите тип сайта</option>
+                        <option value="Сайт-визитка">Сайт-визитка</option>
+                        <option value="Сайт компании">Сайт компании</option>
+                        <option value="Интернет-магазин">Интернет-магазин</option>
+                        <option value="Лендинг">Лендинг</option>
+                        <option value="Другой вариант">Другой вариант</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Описание проекта *</label>
+                    <textarea id="description"
+                              name="description" required></textarea>
+                </div>
+
+                <button type="submit" class="request-submit">
+                    Отправить заявку
+                </button>
+
+                <p class="required-note">
+                    * Поля обязательны для заполнения.
+                </p>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </div>
+
+        <footer class="request-footer">
+            WebCraft — сайт для приёма заявок на веб-разработку
+        </footer>
+
+    </div>
+</main>
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,841 @@
+
+/* ==========================
+   WEBCRAFT — НОВЫЙ ДИЗАЙН
+   Яркий фиолетовый стиль
+   Без анимаций
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #7545F5;
+    --purple-dark: #5126C9;
+    --pink: #ED55A5;
+    --blue: #35B9E8;
+    --yellow: #FFD166;
+    --dark: #21183D;
+    --text: #514968;
+    --muted: #827B94;
+    --background: #F7F4FF;
+    --white: #FFFFFF;
+    --border: #E9E2F7;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ШАПКА */
+
+.header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--purple);
+    font-size: 28px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: var(--dark);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.navigation a:hover {
+    color: var(--pink);
+}
+
+.navigation .nav-button {
+    background: var(--purple);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 12px;
+}
+
+.navigation .nav-button:hover {
+    background: var(--purple-dark);
+    color: white;
+}
+
+/* ГЛАВНЫЙ ЭКРАН */
+
+.hero {
+    background: linear-gradient(135deg, #F2ECFF 0%, #FFEAF5 55%, #E8F8FF 100%);
+    padding: 100px 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.subtitle {
+    display: inline-block;
+    color: var(--purple);
+    background: #E7DEFF;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    color: var(--dark);
+    font-size: 54px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: var(--text);
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: white;
+    padding: 16px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.main-button:hover {
+    background: var(--purple-dark);
+}
+
+/* ИЛЛЮСТРАЦИЯ */
+
+.hero-image {
+    width: 45%;
+    min-width: 300px;
+}
+
+.image-card {
+    background: white;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 15px 45px rgba(89, 49, 170, 0.13);
+    border: 1px solid #EDE5FF;
+}
+
+.image-top {
+    display: flex;
+    gap: 7px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.image-top span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.image-top span:nth-child(1) {
+    background: var(--pink);
+}
+
+.image-top span:nth-child(2) {
+    background: var(--yellow);
+}
+
+.image-top span:nth-child(3) {
+    background: var(--blue);
+}
+
+.image-content {
+    padding: 25px 10px;
+}
+
+.image-line {
+    width: 35%;
+    height: 8px;
+    background: var(--pink);
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.image-title {
+    width: 75%;
+    height: 25px;
+    background: var(--purple);
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.image-text {
+    width: 90%;
+    height: 10px;
+    background: #E9E2F7;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.image-block {
+    width: 100%;
+    height: 140px;
+    background: linear-gradient(135deg, #DCCEFF, #FFD8EB, #C9F0FF);
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* ПРЕИМУЩЕСТВА */
+
+.advantages {
+    padding: 85px 0;
+    background: white;
+}
+
+.advantages h2 {
+    color: var(--dark);
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.advantage-card {
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: #FBF9FF;
+}
+
+.advantage-card:nth-child(2) {
+    background: #FFF4FA;
+    border-color: #F8D8E9;
+}
+
+.advantage-card:nth-child(3) {
+    background: #F0FAFF;
+    border-color: #D3F0FA;
+}
+
+.advantage-card h3 {
+    color: var(--purple);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.advantage-card p {
+    color: var(--text);
+    font-size: 15px;
+}
+
+/* ПРИМЕРЫ САЙТОВ */
+
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.example-card {
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    background: white;
+}
+
+.example-preview {
+    height: 220px;
+    padding: 18px;
+    background: #F1EAFF;
+}
+
+.preview-header {
+    height: 15px;
+    background: white;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.preview-heading {
+    width: 65%;
+    height: 20px;
+    background: var(--purple);
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.preview-line {
+    width: 85%;
+    height: 9px;
+    background: #C8B9EF;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.preview-button {
+    width: 90px;
+    height: 25px;
+    background: var(--pink);
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+.preview-picture {
+    width: 75px;
+    height: 55px;
+    background: #C7EFFF;
+    border-radius: 9px;
+    margin-top: 15px;
+}
+
+.preview-two {
+    background: #FFF0F7;
+}
+
+.preview-two .preview-heading {
+    background: var(--pink);
+}
+
+.preview-two .preview-picture {
+    background: #FFC9E4;
+}
+
+.preview-three {
+    background: #EAF9FF;
+}
+
+.preview-three .preview-heading {
+    background: #219CCB;
+}
+
+.preview-three .preview-button {
+    background: var(--purple);
+}
+
+.example-info {
+    padding: 22px;
+}
+
+.example-info h3 {
+    color: var(--dark);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.example-info p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.examples-note {
+    background: #F2ECFF;
+    color: var(--purple-dark);
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* ФОРМА ЗАЯВКИ */
+
+.request-section {
+    background: linear-gradient(135deg, #F2ECFF, #FFF0F7);
+    padding: 75px 20px 90px;
+    min-height: 75vh;
+}
+
+.request-container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.request-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.request-heading h1 {
+    color: var(--dark);
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.request-heading p {
+    color: var(--text);
+}
+
+.request-form {
+    display: block;
+    width: 100%;
+    background: white;
+    padding: 38px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 15px 40px rgba(89, 49, 170, 0.10);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: var(--dark);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 13px 15px;
+    border: 1px solid #DDD4EE;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: var(--dark);
+    background: #FCFAFF;
+}
+
+.form-group textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(117, 69, 245, 0.12);
+}
+
+.request-form button {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.form-note {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.form-message {
+    margin-top: 15px;
+    color: var(--purple-dark);
+    font-weight: bold;
+}
+
+/* ПОДВАЛ */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 28px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ==========================
+   АДМИНИСТРАТОР
+========================== */
+
+.admin-page {
+    background: #F7F4FF;
+    min-height: 100vh;
+    color: var(--dark);
+}
+
+.admin-header {
+    background: linear-gradient(110deg, #5126C9, #7545F5, #A34DE5);
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header-content h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.admin-header-content h1 span {
+    color: var(--yellow);
+}
+
+.admin-header-content p {
+    margin: 5px 0 0;
+    color: #E8DEFF;
+}
+
+.admin-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.back-link {
+    color: white;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 10px 18px;
+    border-radius: 10px;
+}
+
+.back-link:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.logout-button {
+    color: white;
+    background: var(--pink);
+    border: none;
+    padding: 11px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.admin-main {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.admin-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.admin-intro h2 {
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.admin-intro p {
+    color: var(--muted);
+    margin: 0;
+}
+
+.refresh-button {
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.refresh-button:hover {
+    background: var(--purple-dark);
+}
+
+.requests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.request-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(89, 49, 170, 0.06);
+    overflow-wrap: anywhere;
+}
+
+.request-card h3 {
+    color: var(--purple);
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.request-card p {
+    line-height: 1.6;
+    margin: 12px 0;
+    color: var(--text);
+}
+
+.request-card strong {
+    color: var(--dark);
+}
+
+.request-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.edit-button,
+.delete-button {
+    flex: 1;
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.edit-button {
+    background: var(--purple);
+}
+
+.edit-button:hover {
+    background: var(--purple-dark);
+}
+
+.delete-button {
+    background: #E64D75;
+}
+
+.delete-button:hover {
+    background: #C92E58;
+}
+
+.admin-footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    margin-top: 50px;
+}
+
+/* ==========================
+   ВХОД АДМИНИСТРАТОРА
+========================== */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #E9DEFF, #FFE5F1, #DDF5FF);
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 22px;
+    border: 1px solid var(--border);
+    box-shadow: 0 15px 45px rgba(89, 49, 170, 0.13);
+}
+
+.login-logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--purple);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-logo span {
+    color: var(--pink);
+}
+
+.login-container h1 {
+    font-size: 25px;
+    text-align: center;
+    margin: 0 0 10px;
+    color: var(--dark);
+}
+
+.login-subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+
+.login-container label {
+    display: block;
+    font-weight: bold;
+    color: var(--dark);
+    margin: 16px 0 8px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #DDD4EE;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #FCFAFF;
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(117, 69, 245, 0.12);
+}
+
+.login-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 15px;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: var(--purple-dark);
+}
+
+.login-back {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: var(--purple);
+    text-decoration: none;
+}
+
+#loginMessage {
+    min-height: 20px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ==========================
+   АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ
+========================== */
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .advantages-list,
+    .examples-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .request-section {
+        padding: 40px 15px;
+    }
+
+    .request-heading h1 {
+        font-size: 30px;
+    }
+
+    .request-form {
+        padding: 22px;
+    }
+
+    .admin-header,
+    .admin-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-header-actions {
+        flex-wrap: wrap;
+    }
+
+    .admin-main {
+        margin-top: 30px;
+    }
+
+    .request-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 28px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .advantages h2 {
+        font-size: 28px;
+    }
+}
